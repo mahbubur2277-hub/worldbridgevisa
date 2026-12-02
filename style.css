@@ -10,3 +10,46 @@
     width: 110px;
   }
 }
+/* WORLD BRIDGE UK - HEADER DESIGN */
+
+header {
+    background: #ffffff !important;
+}
+
+.nav_wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100px;
+    padding: 10px 25px;
+}
+
+header .nav_wrap a.logo img {
+    width: 150px !important;
+    max-width: 150px !important;
+    height: auto !important;
+    display: block;
+}
+
+header nav a {
+    color: #102d55 !important;
+    font-weight: 600;
+}
+
+header nav a.wa {
+    background: #c9232b !important;
+    color: #ffffff !important;
+    padding: 12px 18px;
+    border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+    header .nav_wrap a.logo img {
+        width: 110px !important;
+        max-width: 110px !important;
+    }
+
+    .nav_wrap {
+        padding: 8px 12px;
+    }
+}
