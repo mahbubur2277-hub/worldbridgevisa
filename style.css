@@ -53,3 +53,8 @@ header nav a.wa {
         padding: 8px 12px;
     }
 }
+header .wa {
+    background: #c9232b !important;
+    color: #ffffff !important;
+    border: none;
+}
