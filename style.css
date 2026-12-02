@@ -58,3 +58,11 @@ header .wa {
     color: #ffffff !important;
     border: none;
 }
+/* World Bridge WhatsApp button */
+header a.wa,
+header .nav_wrap a.wa {
+    background-color: #c9232b !important;
+    background: #c9232b !important;
+    color: #ffffff !important;
+    border: 1px solid #c9232b !important;
+}
