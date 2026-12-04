@@ -191,4 +191,18 @@ Promise.all(files.map((file,i)=>new Promise(resolve=>{const img=new Image();img.
 results.forEach(img=>{if(img)loaded.push(img)});if(!loaded.length)return;slider.innerHTML="";loaded.forEach((img,i)=>{img.className=i===0?"active":"";slider.appendChild(img)});
 if(loaded.length<2)return;let current=0;setInterval(()=>{loaded[current].classList.remove("active");current=(current+1)%loaded.length;loaded[current].classList.add("active");
 if(sound){sound.currentTime=0;const p=sound.play();if(p&&p.catch)p.catch(()=>{});}},4000);});});
-</script></body></html>
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6b13206dc171b73d0851e17f/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body></html>
